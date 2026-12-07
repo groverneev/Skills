@@ -1,3 +1,6 @@
 [submodule "pstack"]
 	path = pstack
 	url = https://github.com/cursor/plugins.git
+[submodule "unslop"]
+	path = unslop
+	url = https://github.com/heydamir/unslop.git
